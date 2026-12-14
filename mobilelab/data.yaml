@@ -1,0 +1,10 @@
+schema_version: 1
+resources:
+  gatherings:
+    path: /api/gatherings
+    id: id
+    seed: seeds/gatherings.json
+  dish-commitments:
+    path: /api/dish-commitments
+    id: id
+    seed: seeds/dish-commitments.json

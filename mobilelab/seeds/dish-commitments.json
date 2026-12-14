@@ -1,0 +1,4 @@
+[
+  {"id":"demo-dish-1","gatheringId":"demo-lunch","name":"Ensalada de muestra","person":"Persona Demo A","category":"side","servings":4,"status":"ready","dietaryNote":"Nota sintética; confirmar ingredientes","demo":true},
+  {"id":"demo-dish-2","gatheringId":"demo-lunch","name":"Limonada de demostración","person":"Persona Demo B","category":"drink","servings":8,"status":"promised","dietaryNote":"Sin datos reales","demo":true}
+]
